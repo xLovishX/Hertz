@@ -1,0 +1,36 @@
+:root {
+  font-family:
+    'Open Sans',
+    Muli,
+    Helvetica,
+    Arial,
+    sans-serif;
+  color: #111;
+  background: #f5f5f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #ffd100;
+  outline-offset: 3px;
+}
